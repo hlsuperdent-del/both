@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運動習慣調查問卷與遊戲</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+            text-align: center; /* 讓內容居中 */
+        }
+        .container {
+            max-width: 800px; /* 限制內容最大寬度 */
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        /* 確保 iframe 寬度適應容器 */
+        iframe {
+            max-width: 100%;
+            height: 960px; /* 您可以調整這個高度 */
+        }
+
+        /* 以下是新增的遊戲連結按鈕樣式 */
+        .game-link-section {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #e6f7ff; /* 淺藍色背景突出按鈕 */
+            border-radius: 6px;
+        }
+        .game-button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff; /* 藍色按鈕 */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .game-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>同學運動習慣問卷調查</h1>
+        <p>請協助我們填寫這份關於運動習慣的問卷，感謝您的配合！</p>
+
+        <div class="game-link-section">
+            <p>填完問卷想放鬆一下嗎？這裡有一個小遊戲可以玩！</p>
+            <a href="https://hlsuperdent-del.github.io/game/" target="_blank" class="game-button">
+                🎮 立即前往踩地雷遊戲 💣
+            </a>
+        </div>
+        
+        <iframe 
+          src="https://docs.google.com/forms/d/e/1FAIpQLScdKOsbC86LH8INcYE6PzFKN0a_BBfi5ScGspj6skNYb7koQA/viewform?usp=embed_responsive" 
+          width="640" 
+          height="960" 
+          frameborder="0" 
+          marginheight="0" 
+          marginwidth="0"
+        >
+          載入中…
+        </iframe>
+        
+        <p style="margin-top: 30px;">-- 謝謝您完成問卷 --</p>
+    </div>
+
+</body>
+</html>
